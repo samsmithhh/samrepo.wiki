@@ -1,4 +1,4 @@
-Modal dialogs are a popular user interface element used to display information, gather input, or present notifications in a non-intrusive manner. In React applications, modals can be implemented using React Portals—a powerful feature that allows rendering components outside of their parent DOM hierarchy. In this blog, we will explore how to create a modal using [React Portal(https://www.cronj.com/blog/portals-react-js/), its benefits, and practical examples to illustrate its functionality.
+Modal dialogs are a popular user interface element used to display information, gather input, or present notifications in a non-intrusive manner. In React applications, modals can be implemented using React Portals—a powerful feature that allows rendering components outside of their parent DOM hierarchy. In this blog, we will explore how to create a modal using [React Portal](https://www.cronj.com/blog/portals-react-js/), its benefits, and practical examples to illustrate its functionality.
 
 ## Understanding React Portals and Modals
 
